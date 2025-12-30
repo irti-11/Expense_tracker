@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="tracker">
+
+        <h1>My Expense Tracker</h1>
+        <p class="subtitle">Manage your money your way</p>
+
+        <div class="cards">
+            <div class="card balance-card">
+                <span>Total Balance</span>
+                <h2 id="balance">Rs 0</h2>
+            </div>
+            <div class="card income-card">
+                <span>Total Income</span>
+                <h2 id="income">Rs 0</h2>
+            </div>
+            <div class="card expense-card">
+                <span>Total Expense</span>
+                <h2 id="expense">Rs 0</h2>
+            </div>
+        </div>
+
+        <form id="transactionForm" class="transaction-form">
+            <input type="text" id="title" placeholder="Title (e.g., Rent, Salary)" required>
+            <input type="number" id="amount" placeholder="Amount (Rs)" required>
+            <select id="type">
+                <option value="income">Income</option>
+                <option value="expense">Expense</option>
+            </select>
+            <button type="submit">Add Transaction</button>
+        </form>
+
+        <h3>Transactions</h3>
+        <ul id="list"></ul>
+        <button id="clearBtn">Clear All</button>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
